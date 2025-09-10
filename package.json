@@ -9,7 +9,7 @@
     "animate.css": "^4.1.0",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
-    "react-scripts": "3.4.1",
+    "react-scripts": "5.0.1",
     "serve": "^11.3.2"
   },
   "scripts": {
